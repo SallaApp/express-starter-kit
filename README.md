@@ -97,7 +97,7 @@ The starter App comes with an easy _1-command step_ that does the complete setup
 
   > From your App dashboard at [Salla Partner Portal](https://salla.partners/), you will be able to get your App's _Client ID, Client Secret Key and Webhook Secret Key_ which you will use later during the setup process.
 
-- For ExpressJS compatibility : ` NodeJS >= 12.x.x, Node Package Manager and it support any Database [MySQL,MongoDB,PostgreSQL]`
+- For ExpressJS compatibility : ` NodeJS >= 20.19.0, Node Package Manager and it support any Database [MySQL,MongoDB,PostgreSQL]`
 
 That is all!
 
